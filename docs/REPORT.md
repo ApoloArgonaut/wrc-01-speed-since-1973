@@ -194,8 +194,15 @@ punishing routes, while short rallies concentrate fast stages.
 **The control.** Restricting the sample to rallies of similar length, between 250
 and 400 km of stages, the gain drops from +19.9 to **+16.5 km/h**.
 
-Roughly **one third of the apparent gain (3.4 of 19.9 km/h) is explained by the
-shortening of routes**, not by car development.
+**3.5 of the 19.9 km/h are explained by the shortening of routes**, not by car
+development. That is 17% of the total change, not one third.
+
+A regression controlling length differently, with year as the predictor and timed
+kilometres as a covariate, gives 17.7 km/h. The two methods do not agree to the
+decimal and should not: the first restricts the sample to a band where only 10
+rallies from the 1970s remain, the second uses all 141 from both extremes. What
+both support is that the calendar effect sits between 11% and 17% of the total
+change.
 
 By decade, with the control applied:
 
@@ -339,7 +346,7 @@ rallies can be entirely different in character.
 
 An analysis of these data could have concluded that the WRC improved 24.6% without
 mentioning the shortening of routes. That would be a correct number and a false
-conclusion: it would attribute to engineering a change that is one third
+conclusion: it would attribute to engineering a change that is 11% to 17%
 attributable to rallies getting shorter.
 
 The length control does not remove the comparability problem. It reduces it enough
