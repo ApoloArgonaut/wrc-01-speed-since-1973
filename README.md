@@ -49,7 +49,7 @@ metido mi criterio dentro del resultado.
 
 ## Los resultados
 
-### La velocidad subió 24.6%, pero un tercio de eso es el calendario
+### La velocidad subió 24.6%, pero una parte de eso es el calendario
 
 ![Evolución de la velocidad media](reports/figures/01-serie-temporal.png)
 
@@ -63,12 +63,19 @@ a 298 en los veinte, y la longitud tiene relación negativa con la velocidad med
 ![Distancia de tramos por década](reports/figures/04-distancia.png)
 
 Si comparo solo rallys de longitud parecida, entre 250 y 400 km de tramos, la
-mejora baja a 16.5 km/h. Es decir, un tercio de la cifra original era el recorte
-del recorrido y no el coche.
+mejora baja a 16.5 km/h. Son 3.5 km/h de los 19.9, o sea que cerca de una sexta
+parte del cambio es el recorte del recorrido y no el coche.
+
+Una regresión que controla la longitud de otra forma, con el año como variable y
+los kilómetros cronometrados como covariable, da 17.7 km/h. Los dos métodos no
+coinciden al decimal, y no deberían: el primero restringe la muestra a una banda
+donde solo quedan 10 rallys de los setenta, el segundo usa los 141 de los dos
+extremos. Lo que ambos dicen es que el efecto del calendario está entre el 11% y
+el 17% del cambio total, no un tercio.
 
 ![Velocidad frente a distancia](reports/figures/05-velocidad-vs-distancia.png)
 
-### La nieve pasó de la más lenta a la más rápida
+### En nieve el salto fue casi el triple que en tierra
 
 ![Brecha entre superficies](reports/figures/03-brecha-superficie.png)
 
@@ -78,15 +85,20 @@ del recorrido y no el coche.
 | Asfalto | 75.9 km/h (n=30) | 98.4 km/h (n=28) | +22.5 |
 | Tierra | 88.7 km/h (n=22) | 100.0 km/h (n=50) | +11.2 |
 
-En los setenta la nieve era la superficie más lenta del campeonato. Ahora es la
-más rápida, casi 20 km/h por encima del asfalto. Es el cambio más grande de los
-tres y apunta a que la tracción y los neumáticos de clavos avanzaron más que la
-potencia, lo cual tiene sentido: en nieve el motor nunca fue el límite.
+En los setenta la superficie más lenta del campeonato era el asfalto, con la nieve
+segunda a 2.7 km/h de diferencia. La tierra ya era la más rápida. Cincuenta años
+después el orden se invirtió: la nieve es la más rápida, casi 20 km/h por encima
+del asfalto, que quedó última.
 
-Dicho eso, el tamaño de muestra es de 4 rallys en los setenta y 7 hoy. El signo
-del cambio es consistente porque las décadas intermedias van en la misma
-dirección, pero la magnitud tiene un intervalo amplio. Con esos números, defender
-"+41 km/h" como cifra precisa es pedirle a los datos más de lo que dan.
+Lo interesante es que el cambio no vino de que la nieve fuera lenta antes, sino de
+que mejoró 3.7 veces más que la tierra. En nieve el motor nunca fue el límite, así
+que una mejora de 41 km/h apunta a neumáticos de clavos y tracción más que a
+potencia, que es lo que sí habría movido el asfalto.
+
+Dicho eso, revisando qué rallys son, el tamaño de muestra es peor de lo que
+parece: los cuatro de los setenta son el de Suecia, y de los siete de hoy seis son
+el de Suecia y uno el Arctic Rally de Finlandia. Es un rally, no una superficie.
+La magnitud no se defiende; lo único que se sostiene es la dirección del cambio.
 
 ### La fiabilidad se multiplicó
 
@@ -120,12 +132,12 @@ DiD (tierra − asfalto) = −2.83 km/h   (ee 4.22, t = −0.67)
 ```
 
 El efecto sale negativo y estadísticamente indistinguible de cero. Mirando el dato
-con más cuidado se entiende por qué: en 1973 la tierra ya era 13 km/h más rápida
-que el asfalto. Las dos superficies no son comparables de entrada. Los rallys de
-asfalto del calendario clásico, como el Tour de Corse o Montecarlo, son trazados
-lentos y revirados, mientras que los de tierra incluyen Finlandia, que es de las
-cosas más rápidas del calendario. Usarlas como grupo de tratamiento y control no
-identifica nada.
+con más cuidado se entiende por qué: entre 1973 y 1979 la tierra ya era 12.8 km/h
+más rápida que el asfalto. Las dos superficies no son comparables de entrada. Los
+rallys de asfalto del calendario clásico, como el Tour de Corse o Montecarlo, son
+trazados lentos y revirados, mientras que los de tierra incluyen Finlandia, que es
+de las cosas más rápidas del calendario. Usarlas como grupo de tratamiento y
+control no identifica nada.
 
 Dejé el resultado negativo escrito en vez de buscar el corte de años que sí diera
 significativo. Escoger la ventana después de ver los datos es la forma más fácil
@@ -210,8 +222,10 @@ y está reportado como resultado negativo.
 Que los coches de hoy sean mejores que los de 1973. Mido velocidad media del
 ganador en un rally, que es otra cosa.
 
-Que la nieve sea la superficie más rápida del WRC en general. Es la más rápida
-entre los rallys de nieve que están en el calendario, que son pocos y recientes.
+Que la nieve sea la superficie más rápida del WRC en general. Ahí no hay una
+muestra de nieve: hay un rally. Los cuatro de los setenta son el de Suecia, y de
+los siete de hoy seis son el de Suecia y uno el Arctic Rally de Finlandia. Lo que
+mide esa fila de la tabla es cómo cambió un rally sueco, no cómo cambió la nieve.
 
 ## Fuente y licencia
 
