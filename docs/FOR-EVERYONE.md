@@ -18,7 +18,7 @@ That means there is an archive of more than fifty years of official results from
 the same sport. Excellent material for a simple question: how much faster is a
 rally today than half a century ago?
 
-The quick answer is 24.6% faster. The interesting answer is that one third of that
+The quick answer is 24.6% faster. The interesting answer is that part of that
 improvement has nothing to do with the cars.
 
 ---
@@ -187,8 +187,8 @@ Because the interesting result is not the big number. It is having found that th
 big number was inflated, and having been able to prove it with the archive itself.
 
 An analysis that only said "rallies are 24.6% faster" would be correct and
-misleading at the same time. The useful part was discovering that one third of it
-was the route, and having the data to support it.
+misleading at the same time. The useful part was discovering that 3.5 of those
+19.9 km/h were the route, and having the data to support it.
 
 And the second useful part was the experiment that failed. Publishing that 4WD
 cannot be isolated with these data is worth more than a forced result, because
