@@ -202,8 +202,15 @@ rápidos.
 **El control.** Restringiendo la muestra a rallys de longitud parecida, entre 250
 y 400 km de tramos, la mejora pasa de +19.9 a **+16.5 km/h**.
 
-Es decir, **aproximadamente un tercio de la mejora aparente (3.4 de 19.9 km/h) se
-explica por el recorte del recorrido**, no por mejoras en el coche.
+Es decir, **3.5 de los 19.9 km/h se explican por el recorte del recorrido**, no por
+mejoras en el coche. Es el 17% del cambio total, no un tercio.
+
+Una regresión que controla la longitud de otra forma, con el año como variable y
+los kilómetros cronometrados como covariable, da 17.7 km/h. Los dos métodos no
+coinciden al decimal y no deberían: el primero restringe la muestra a una banda
+donde solo quedan 10 rallys de los setenta, el segundo usa los 141 de los dos
+extremos. Lo que ambos sostienen es que el efecto del calendario está entre el 11%
+y el 17% del cambio total.
 
 Por década, con el control aplicado:
 
@@ -349,8 +356,8 @@ distintas.
 
 Un análisis con estos datos podría haber concluido que el WRC mejoró un 24.6% sin
 mencionar el recorte del recorrido. Sería una cifra correcta y una conclusión
-falsa: atribuiría a la ingeniería un cambio que en un tercio corresponde a que los
-rallys se acortaron.
+falsa: atribuiría a la ingeniería un cambio que en un 11% a 17% corresponde a que
+los rallys se acortaron.
 
 El control por longitud no elimina el problema de la comparabilidad. Lo reduce lo
 suficiente para que la cifra de +16.5 km/h sea defendible y la de +19.9 no.
