@@ -18,7 +18,7 @@ Eso significa que hay un archivo de más de cincuenta años de resultados oficia
 del mismo deporte. Es un material excelente para una pregunta sencilla: ¿qué tanto
 más rápido es un rally hoy que hace medio siglo?
 
-La respuesta rápida es 24.6% más rápido. La respuesta interesante es que un tercio
+La respuesta rápida es 24.6% más rápido. La respuesta interesante es que una parte
 de esa mejora no tiene nada que ver con los coches.
 
 ---
@@ -187,8 +187,8 @@ Porque el resultado interesante no es el número grande. Es haber encontrado que
 número grande estaba inflado, y haber podido demostrarlo con el propio archivo.
 
 Un análisis que solo dijera "los rallys son 24.6% más rápidos" sería correcto y
-engañoso al mismo tiempo. La parte útil fue descubrir que un tercio de eso era el
-recorrido, y tener los datos para sostenerlo.
+engañoso al mismo tiempo. La parte útil fue descubrir que 3.5 de esos 19.9 km/h
+eran el recorrido, y tener los datos para sostenerlo.
 
 Y la segunda parte útil fue el experimento que falló. Publicar que el 4WD no se
 puede aislar con estos datos vale más que un resultado forzado, porque cualquiera
