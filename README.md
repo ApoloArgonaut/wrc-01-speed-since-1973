@@ -227,6 +227,26 @@ muestra de nieve: hay un rally. Los cuatro de los setenta son el de Suecia, y de
 los siete de hoy seis son el de Suecia y uno el Arctic Rally de Finlandia. Lo que
 mide esa fila de la tabla es cómo cambió un rally sueco, no cómo cambió la nieve.
 
+## Documentación
+
+Este repositorio tiene cuatro documentos, en dos niveles de profundidad y dos idiomas.
+
+**Para leer el resultado sin tecnicismos**
+
+| | |
+|---|---|
+| [Para todos](docs/PARA-TODOS.md) | Español. Qué se hizo, qué se encontró y qué no se puede afirmar |
+| [For everyone](docs/FOR-EVERYONE.md) | English. The same, in plain language |
+
+**Para revisar el método**
+
+| | |
+|---|---|
+| [Informe técnico](docs/INFORME.md) | Español. Proceso completo, control de calidad, tablas y glosario |
+| [Technical report](docs/REPORT.md) | English. Same content, written in English |
+
+El README que estás leyendo es la portada. El informe técnico es el cuerpo: entra en las decisiones de método, los 24 registros descartados con su motivo, y las limitaciones una por una.
+
 ## Fuente y licencia
 
 `juwra.com` es un archivo independiente del WRC que mantiene Jonkka desde 1973.
