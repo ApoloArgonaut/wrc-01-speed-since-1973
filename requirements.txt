@@ -1,6 +1,12 @@
-pandas>=2.0
-numpy>=1.26
-matplotlib>=3.8
-requests>=2.31
-beautifulsoup4>=4.12
-lxml>=5.0
+# Verificado con estas versiones. El techo evita que una futura major rompa el
+# pipeline sin que nadie lo haya probado.
+#
+# El código funciona con pandas 2.3.3 y 3.1.2: produce el mismo JSON y las mismas
+# figuras, byte por byte. El piso en 2.3 es deliberado, para no excluir a quien
+# tenga un entorno algo más antiguo.
+pandas>=2.3,<4
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+lxml>=5.0,<7
